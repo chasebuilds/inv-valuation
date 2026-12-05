@@ -1,0 +1,25 @@
+# inv-valuation demo project (Fernhollow Trading Co. (fictional))
+company = "Fernhollow Trading Co. (fictional)"
+method = "fifo"
+
+[files]
+items = "items.csv"
+movements = "movements.csv"
+periods = "periods.csv"
+nrv = "nrv.csv"
+landed_costs = "landed_costs.csv"
+
+[policy]
+negative_inventory = "reject"   # or "allow": pending-cost layer, trued up on the next receipt
+nrv_level = "item"              # or "category"
+nrv_reversal = "reverse"        # or "no_reversal"; check your reporting framework
+rounding_account = "6990 Rounding differences"
+
+[accounts]
+inventory = "1300 Inventory"
+allowance = "1310 Inventory valuation allowance"
+ap = "2000 Accounts payable"
+landed = "2050 Freight and duty accrued"
+cogs = "5000 Cost of goods sold"
+shrink = "5100 Inventory shrinkage and adjustments"
+writedown = "5200 Inventory write-down to NRV"

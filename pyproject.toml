@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inv-valuation"
+version = "0.1.0"
+description = "Inventory valuation engine for small businesses and bookkeepers: FIFO, LIFO, averages, specific ID, landed cost, lower of cost and NRV, journal entries. Stdlib only."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "chasebuilds" }]
+requires-python = ">=3.11"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+inv-valuation = "inv_valuation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+# Long user-facing strings and HTML/CSS templates stay on one line.
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]

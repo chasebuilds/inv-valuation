@@ -1,0 +1,5 @@
+id,doc,amount,basis,kind
+LC1,PO-101,186.00,weight,freight
+LC2,PO-101,312.40,value,duty
+LC3,PO-103,140.00,quantity,freight
+LC4,PO-104,95.00,weight,freight
