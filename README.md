@@ -157,6 +157,7 @@ Only pages actually fetched for this project:
 
 - [cycle-count](https://github.com/chasebuilds/cycle-count): inventory cycle counts and variance
 - [gl-close](https://github.com/chasebuilds/gl-close): month-end close engine
+- [bom-cost](https://github.com/chasebuilds/bom-cost): bill of materials cost rollup
 
 ## License
 
