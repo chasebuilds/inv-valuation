@@ -153,6 +153,11 @@ Only pages actually fetched for this project:
 - Wikipedia, FIFO and LIFO accounting (definition of the LIFO reserve): https://en.wikipedia.org/wiki/FIFO_and_LIFO_accounting
 - PyPI JSON API for the name check: https://pypi.org/pypi/inv-valuation/json
 
+## Related projects
+
+- [cycle-count](https://github.com/chasebuilds/cycle-count): inventory cycle counts and variance
+- [gl-close](https://github.com/chasebuilds/gl-close): month-end close engine
+
 ## License
 
 MIT, copyright chasebuilds. See `LICENSE`.
